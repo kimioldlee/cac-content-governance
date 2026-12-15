@@ -1,13 +1,13 @@
 {
-  "research_date": "2026-12-04",
+  "research_date": "2026-12-15",
   "column_records": 704,
   "unique_column_pages": 703,
   "column_page_count": 37,
   "article_text_ok": 686,
   "article_text_needs_review": 17,
   "screening": {
-    "治理材料": 244,
-    "非治理材料排除": 413,
+    "非治理材料排除": 414,
+    "治理材料": 243,
     "相邻领域排除": 5,
     "背景与解读": 24,
     "待核验": 17
